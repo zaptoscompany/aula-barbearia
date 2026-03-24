@@ -3,5 +3,6 @@
     <HeroSection />
     <SobreNos />
     <Servicos />
+    <Contato />
   </div>
 </template>
